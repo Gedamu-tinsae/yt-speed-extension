@@ -1,12 +1,17 @@
 {
   "manifest_version": 3,
   "name": "YouTube Speed Extension",
-  "version": "1.0",
-  "description": "Automatically sets YouTube videos to play at 1.5x speed by default.",
+  "version": "1.1",
+  "description": "Automatically sets YouTube videos to play at your preferred speed by default.",
   "permissions": [
     "tabs",
-    "activeTab"
+    "activeTab",
+    "storage"
   ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "YouTube Speed Extension"
+  },
   "background": {
     "service_worker": "background.js"
   },
@@ -18,5 +23,6 @@
   ],
   "icons": {
     "48": "icon.png"
-  }
+  },
+  "options_page": "options.html"
 }

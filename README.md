@@ -1,24 +1,25 @@
 # YouTube Speed Extension
 
-This browser extension automatically sets YouTube videos to play at 1.5x speed by default.
+This browser extension automatically sets YouTube videos to play at your preferred speed by default.
+
+## Features
+
+- Automatically adjusts YouTube video playback speed to your preference
+- Configurable playback speed (0.25x to 3.0x)
+- Toggle functionality to enable/disable the extension
+- Settings page to customize your preferred speed
 
 ## Installation
 
-1. Clone the repository:
-   ```
-   git clone https://github.com/yourusername/yt-speed-extension.git
-   ```
-2. Navigate to the extension directory:
-   ```
-   cd yt-speed-extension
-   ```
-3. Load the extension in your browser:
-   - For Chrome: Go to `chrome://extensions/`, enable "Developer mode", click "Load unpacked", and select the `yt-speed-extension` directory.
-   - For Firefox: Go to `about:debugging#/runtime/this-firefox`, click "Load Temporary Add-on", and select the `manifest.json` file.
+1. Load the extension in your browser:
+   - For Chrome: Go to `chrome://extensions/`, enable "Developer mode", click "Load unpacked", and select the `src` directory.
+   - For Firefox: Go to `about:debugging#/runtime/this-firefox`, click "Load Temporary Add-on", and select the `src/manifest.json` file.
 
 ## Usage
 
-Once the extension is loaded, it will automatically adjust the playback speed of YouTube videos to 1.5x whenever a video is played.
+Once the extension is loaded, it will automatically adjust the playback speed of YouTube videos according to your settings.
+- Click the extension icon to toggle it on/off
+- Click "Settings" in the popup to adjust your preferred speed
 
 ## Contributing
 
