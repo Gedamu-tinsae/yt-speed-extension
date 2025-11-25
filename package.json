@@ -1,0 +1,19 @@
+{
+  "name": "yt-speed-extension",
+  "version": "1.0.0",
+  "description": "A browser extension that automatically sets YouTube videos to play at 1.5x speed by default.",
+  "main": "src/content.js",
+  "scripts": {
+    "build": "echo 'Build script not defined'",
+    "test": "echo 'Test script not defined'"
+  },
+  "dependencies": {},
+  "devDependencies": {},
+  "keywords": [
+    "browser-extension",
+    "youtube",
+    "speed"
+  ],
+  "author": "Your Name",
+  "license": "MIT"
+}
